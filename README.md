@@ -19,13 +19,13 @@ This added a lot of extra challenge, but helped me gain ne insight into this fie
 ### Specifications
 
 BOM: 
-6x Cherry MX Switches
-6x DSA Keycaps
-4x M3x16mm SHCS Bolts
-6x 1N4148 DO-35 Diodes.
-1x 0.91" 128x32 OLED Display
-1x XIAO RP2040
-1x Case (1 printed parts)
+- 6x Cherry MX Switches
+- 6x DSA Keycaps
+- 4x M3x16mm SHCS Bolts
+- 6x 1N4148 DO-35 Diodes.
+- 1x 0.91" 128x32 OLED Display
+- 1x XIAO RP2040
+- 1x Case (1 printed parts)
 
 Others:
 - KMK Firmware
